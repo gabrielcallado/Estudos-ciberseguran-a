@@ -28,4 +28,4 @@ Todo o conteúdo aqui foi praticado **apenas em laboratórios autorizados** (Try
 
 ## 👤 Autor
 
-Gabriel (Nix) — estudante de Análise e Desenvolvimento de Sistemas, em transição para a área de cibersegurança.
+Gabriel— estudante de Análise e Desenvolvimento de Sistemas, em transição para a área de cibersegurança.
